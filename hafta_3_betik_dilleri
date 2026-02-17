@@ -1,0 +1,50 @@
+a=45
+b='hasan'
+def alper(arr):
+    try:
+        sayac=0
+        while True:
+            X = arr[sayac]
+            sayac += 1
+    except:
+        print(sayac)
+def alper2(arr):
+    try:
+        sayac=0
+        while True:
+            X = arr[sayac]
+        sayac += 1
+    except:
+        pass
+    return sayac
+
+
+import random
+A=[['doğa', 'irem', 'aslı', 'benan', 'aslı'],
+['doğa', 'irem', 'aslı', 'benan'],
+['doğa', 'irem', 'benan', 'aslı', 'benan']]
+
+B=['doğa', 'irem', 'aslı', 'benan', 'aslı']
+for i in B:
+    print(i)
+sayac=0
+for dizi in A:
+    for isim in dizi:
+        print(isim)
+        sayac+=1
+        print(sayac)
+
+y = alper(A)
+print(y)
+print(type(y))
+
+z = alper2(A)
+print(z)
+print(type(z))
+
+from aslı import *
+import random
+while True:
+    rsi_ = random.randint(1, 100)
+    print(rsi_)
+    trade(rsi_)
